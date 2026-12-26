@@ -1,6 +1,6 @@
 {
   "name": "bog_dobro_app",
-  "version": "0.0.20261225142150",
+  "version": "0.0.20261226135021",
   "exports": {
     "node": {
       "import": "./node.mjs",
